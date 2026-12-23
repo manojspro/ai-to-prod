@@ -1,5 +1,5 @@
 export const PACKAGE_NAME = "aitoprod";
-export const VERSION = "0.1.0";
+export const VERSION = "1.0.0";
 
 export { CHECKS, PILLARS } from "./checks/index.js";
 export { generateChecklistMarkdown } from "./core/checklist.js";
