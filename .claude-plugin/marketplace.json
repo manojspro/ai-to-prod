@@ -15,7 +15,7 @@
 			"version": "0.1.0",
 			"description": "Make your app production ready: audit, score, and harden vibe-coded apps before launch. Catch leaked secrets, missing rate limits, unsafe CORS & weak error handling at ₹0 token cost.",
 			"homepage": "https://ai-utilities.pages.dev/plugins/ai-to-prod",
-			"repository": "https://github.com/manojspro/aitoprod",
+			"repository": "https://github.com/manojspro/ai-to-prod",
 			"license": "MIT",
 			"category": "security"
 		}

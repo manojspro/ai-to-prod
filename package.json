@@ -7,10 +7,10 @@
 	"homepage": "https://ai-utilities.pages.dev/plugins/ai-to-prod",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/manojspro/aitoprod.git"
+		"url": "git+https://github.com/manojspro/ai-to-prod.git"
 	},
 	"bugs": {
-		"url": "https://github.com/manojspro/aitoprod/issues"
+		"url": "https://github.com/manojspro/ai-to-prod/issues"
 	},
 	"keywords": [
 		"aitoprod",
@@ -35,7 +35,7 @@
 	"module": "./dist/index.js",
 	"types": "./dist/index.d.ts",
 	"bin": {
-		"aitoprod": "./dist/cli.js"
+		"aitoprod": "dist/cli.js"
 	},
 	"exports": {
 		".": {

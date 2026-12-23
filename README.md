@@ -4,7 +4,7 @@
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](./package.json)
 
-Your AI got it working on localhost. **AI To Prod** (published on npm and GitHub as **`aitoprod`**) audits your repo locally, scores production readiness (**0–100**), and guides your agent to add rate limits, input validation, error boundaries, security headers, and graceful shutdown before real users arrive — at **₹0 LLM token cost**.
+Your AI got it working on localhost. **AI To Prod** (published on npm as **`aitoprod`**, GitHub as **`manojspro/ai-to-prod`**) audits your repo locally, scores production readiness (**0–100**), and guides your agent to add rate limits, input validation, error boundaries, security headers, and graceful shutdown before real users arrive — at **₹0 LLM token cost**.
 
 * **Interactive Browser Playground (100% client-side):** https://ai-utilities.pages.dev/plugins/ai-to-prod
 * **LLM-Friendly Docs (`llms.txt`):** https://ai-utilities.pages.dev/llms/plugins/ai-to-prod.txt
@@ -53,23 +53,23 @@ AI To Prod ships native, conflict-free manifests for every major AI coding agent
 
 ### Google Antigravity
 ```bash
-agy plugin install [https://github.com/manojspro/aitoprod](https://github.com/manojspro/aitoprod)
+agy plugin install [https://github.com/manojspro/ai-to-prod](https://github.com/manojspro/ai-to-prod)
 ```
 
 ### Claude Code
 ```bash
-claude plugin marketplace add manojspro/aitoprod
+claude plugin marketplace add manojspro/ai-to-prod
 claude plugin install ai-to-prod@ai-to-prod
 ```
 
 ### Gemini CLI
 ```bash
-gemini extensions install [https://github.com/manojspro/aitoprod](https://github.com/manojspro/aitoprod)
+gemini extensions install [https://github.com/manojspro/ai-to-prod](https://github.com/manojspro/ai-to-prod)
 ```
 
 ### Universal (`skills.sh` — Cursor, Codex, Windsurf, Copilot & 75+ Agents)
 ```bash
-npx skills add manojspro/aitoprod
+npx skills add manojspro/ai-to-prod
 ```
 
 ### Cursor & OpenAI Codex
