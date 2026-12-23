@@ -1,0 +1,23 @@
+#!/usr/bin/env sh
+set -u
+
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+PLUGIN_ROOT=$(CDPATH= cd -- "${SCRIPT_DIR}/.." && pwd)
+LOCAL_CLI="${PLUGIN_ROOT}/dist/cli.js"
+
+INPUT=$(cat 2>/dev/null || true)
+
+if [ -f "${LOCAL_CLI}" ] && command -v node >/dev/null 2>&1; then
+	OUT=$(printf '%s' "${INPUT}" | node "${LOCAL_CLI}" hook 2>/dev/null || true)
+elif command -v npx >/dev/null 2>&1; then
+	OUT=$(printf '%s' "${INPUT}" | npx --yes --quiet vibe-to-prod hook 2>/dev/null || true)
+else
+	OUT=""
+fi
+
+if [ -n "${OUT}" ]; then
+	printf '%s\n' "${OUT}"
+else
+	printf '{"continue":true}\n'
+fi
+exit 0

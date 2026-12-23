@@ -1,0 +1,23 @@
+{
+	"name": "vibe-to-prod",
+	"owner": {
+		"name": "Manoj  ",
+		"url": "https://github.com/manojspro"
+	},
+	"metadata": {
+		"description": "VibeToProd — Production Hardening Guard for AI-Built Apps",
+		"version": "0.1.0"
+	},
+	"plugins": [
+		{
+			"name": "vibe-to-prod",
+			"source": ".",
+			"version": "0.1.0",
+			"description": "Make your app production ready: audit, score, and harden vibe-coded apps before launch. Catch leaked secrets, missing rate limits, unsafe CORS & weak error handling at ₹0 token cost.",
+			"homepage": "https://ai-utilities.pages.dev/plugins/vibe-to-prod",
+			"repository": "https://github.com/manojspro/vibe-to-prod",
+			"license": "MIT",
+			"category": "security"
+		}
+	]
+}

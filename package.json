@@ -1,0 +1,82 @@
+{
+	"name": "vibe-to-prod",
+	"version": "0.1.0",
+	"description": "Make your app production ready: audit, score, and harden vibe-coded apps before launch. Catch leaked secrets, missing rate limits, unsafe CORS & weak error handling at ₹0 token cost.",
+	"license": "MIT",
+	"author": "Manoj <https://github.com/manojspro>",
+	"homepage": "https://ai-utilities.pages.dev/plugins/vibe-to-prod",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/manojspro/vibe-to-prod.git"
+	},
+	"bugs": {
+		"url": "https://github.com/manojspro/vibe-to-prod/issues"
+	},
+	"keywords": [
+		"vibe-to-prod",
+		"vibetoprod",
+		"production-readiness",
+		"security-audit",
+		"ai-coding",
+		"antigravity",
+		"claude-code",
+		"cursor",
+		"codex",
+		"gemini-cli",
+		"cli"
+	],
+	"type": "module",
+	"packageManager": "pnpm@12.11.2",
+	"engines": {
+		"node": ">=22.0.0"
+	},
+	"sideEffects": false,
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"bin": {
+		"vibe-to-prod": "./dist/cli.js"
+	},
+	"exports": {
+		".": {
+			"import": {
+				"types": "./dist/index.d.ts",
+				"default": "./dist/index.js"
+			},
+			"require": {
+				"types": "./dist/index.d.cts",
+				"default": "./dist/index.cjs"
+			}
+		}
+	},
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"scripts": {
+		"build": "rm -rf dist && tsdown",
+		"dev": "tsdown --watch",
+		"typecheck": "tsc --noEmit",
+		"lint": "biome check .",
+		"lint:fix": "biome check --write .",
+		"test": "vitest run",
+		"test:coverage": "vitest run --coverage",
+		"sync-version": "node scripts/sync-version.mjs",
+		"version-packages": "changeset version && node scripts/sync-version.mjs && pnpm lint:fix",
+		"check:pack": "publint && rm -f vibe-to-prod-*.tgz && pnpm pack && attw vibe-to-prod-*.tgz && rm -f vibe-to-prod-*.tgz",
+		"check:all": "pnpm typecheck && pnpm lint && pnpm test && pnpm build && pnpm check:pack",
+		"release:publish": "pnpm build && changeset publish"
+	},
+	"devDependencies": {
+		"@arethetypeswrong/cli": "^0.18.6",
+		"@biomejs/biome": "^2.6.12",
+		"@changesets/cli": "^3.2.0",
+		"@types/node": "^26.6.12",
+		"@vitest/coverage-v8": "^5.1.2",
+		"publint": "^0.3.25",
+		"tsdown": "^0.23.11",
+		"typescript": "^7.1.2",
+		"vitest": "^5.1.2"
+	}
+}
