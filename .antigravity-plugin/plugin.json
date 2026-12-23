@@ -2,7 +2,7 @@
 	"$schema": "https://antigravity.google/schemas/v1/plugin.json",
 	"name": "ai-to-prod",
 	"displayName": "AI To Prod",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Make your app production ready: audit, score, and harden vibe-coded apps before launch. Catch leaked secrets, missing rate limits, unsafe CORS & weak error handling at ₹0 token cost.",
 	"author": {
 		"name": "Manoj Salvi (MPrifact)",
