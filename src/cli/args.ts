@@ -48,13 +48,13 @@ const VALID_FAIL_ON = new Set<FailOnThreshold>([
 	"none",
 ]);
 
-export const HELP_TEXT = `VibeToProd (vibe-to-prod) — Production Readiness Guard for AI-Built Apps
+export const HELP_TEXT = `AI To Prod (aitoprod) — Production Readiness Guard for AI-Built Apps
 
 Usage:
-  vibe-to-prod audit [paths...]     Audit repository or specific paths (default)
-  vibe-to-prod diff                 Audit only git-changed files
-  vibe-to-prod checklist [paths...] Generate a tailored PROD_CHECKLIST.md
-  vibe-to-prod hook                 Run non-blocking PostToolUse agent hook (stdin JSON)
+  aitoprod audit [paths...]       Audit repository or specific paths (default)
+  aitoprod diff                   Audit only git-changed files
+  aitoprod checklist [paths...]   Generate a tailored PROD_CHECKLIST.md
+  aitoprod hook                   Run non-blocking PostToolUse agent hook (stdin JSON)
 
 Options:
   -f, --format <text|json|markdown> Output format (default: text)

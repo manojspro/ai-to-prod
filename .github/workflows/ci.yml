@@ -35,5 +35,5 @@ jobs:
       - name: Verify >=90% coverage thresholds
         run: pnpm test:coverage
 
-      - name: Dogfood VibeToProd on its own codebase
+      - name: Dogfood AI To Prod on its own codebase
         run: node dist/cli.js audit --fail-on high

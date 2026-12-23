@@ -29,7 +29,7 @@ export function generateChecklistMarkdown(report: AuditReport): string {
 		: "NOT PRODUCTION-READY — resolve blockers before launch";
 
 	const header = [
-		"# VibeToProd Production Readiness Checklist",
+		"# AI To Prod Production Readiness Checklist",
 		"",
 		`- **Prod-Ready Score:** **${report.score}/100** (Grade **${report.grade}**)`,
 		`- **Launch Status:** ${status}`,

@@ -3,7 +3,7 @@ import path from "node:path";
 import { normalizePath } from "../core/language.js";
 import type { AuditFileInput, AuditOptions, Severity } from "../core/types.js";
 
-export interface VibeToProdConfig {
+export interface AiToProdConfig {
 	readonly disabledChecks?: readonly string[];
 	readonly minSeverity?: Severity;
 	readonly ignoreTestFiles?: boolean;
@@ -163,8 +163,8 @@ function readLinesIfExists(filePath: string): readonly string[] {
 	}
 }
 
-export function loadProjectConfig(cwd: string): VibeToProdConfig {
-	const configPath = path.join(cwd, ".vibetoprod.json");
+export function loadProjectConfig(cwd: string): AiToProdConfig {
+	const configPath = path.join(cwd, ".ai-to-prod.json");
 	if (!fs.existsSync(configPath)) {
 		return {};
 	}
@@ -241,11 +241,11 @@ export function readAuditFile(
 export function scanWorkspaceFiles(
 	cwd: string,
 	targetPaths: readonly string[] = [],
-	config: VibeToProdConfig = {},
+	config: AiToProdConfig = {},
 ): readonly AuditFileInput[] {
 	const ignoreLines = [
 		...readLinesIfExists(path.join(cwd, ".gitignore")),
-		...readLinesIfExists(path.join(cwd, ".vibetoprodignore")),
+		...readLinesIfExists(path.join(cwd, ".ai-to-prodignore")),
 		...(config.ignore ?? []),
 	];
 	const matcher = buildIgnoreMatcher(ignoreLines);
@@ -318,7 +318,7 @@ export function scanWorkspaceFiles(
 }
 
 export function mergeAuditOptions(
-	config: VibeToProdConfig,
+	config: AiToProdConfig,
 	cliOverrides: AuditOptions,
 ): AuditOptions {
 	const disabledChecks = [

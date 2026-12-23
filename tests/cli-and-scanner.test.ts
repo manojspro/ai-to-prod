@@ -13,7 +13,7 @@ import { FAKE_STRIPE_KEY } from "./test-secrets.js";
 const tempDirs: string[] = [];
 
 function makeTempDir(): string {
-	const dir = fs.mkdtempSync(path.join(os.tmpdir(), "vtp-cli-test-"));
+	const dir = fs.mkdtempSync(path.join(os.tmpdir(), "atp-cli-test-"));
 	tempDirs.push(dir);
 	return dir;
 }
@@ -44,7 +44,7 @@ describe("CLI argument parser", () => {
 			"--min-severity",
 			"medium",
 			"--disable",
-			"empty-catch-block,VTP-OPS-004",
+			"empty-catch-block,ATP-OPS-004",
 			"--include-tests",
 			"--no-project-checks",
 			"-o",
@@ -59,7 +59,7 @@ describe("CLI argument parser", () => {
 		expect(complex.minSeverity).toBe("medium");
 		expect(complex.disabledChecks).toEqual([
 			"empty-catch-block",
-			"VTP-OPS-004",
+			"ATP-OPS-004",
 		]);
 		expect(complex.includeTests).toBe(true);
 		expect(complex.noProjectChecks).toBe(true);
@@ -83,7 +83,7 @@ describe("CLI argument parser", () => {
 });
 
 describe("workspace scanner, config loading & CLI runner", () => {
-	it("respects .gitignore, .vibetoprodignore, .vibetoprod.json, and default ignored dirs", () => {
+	it("respects .gitignore, .ai-to-prodignore, .ai-to-prod.json, and default ignored dirs", () => {
 		const dir = makeTempDir();
 		fs.mkdirSync(path.join(dir, "src"), { recursive: true });
 		fs.mkdirSync(path.join(dir, "ignored-dir"), { recursive: true });
@@ -94,11 +94,11 @@ describe("workspace scanner, config loading & CLI runner", () => {
 			"ignored-dir/\nsecret.generated.ts\n",
 		);
 		fs.writeFileSync(
-			path.join(dir, ".vibetoprodignore"),
+			path.join(dir, ".ai-to-prodignore"),
 			"# comment\nskip-me.ts\n",
 		);
 		fs.writeFileSync(
-			path.join(dir, ".vibetoprod.json"),
+			path.join(dir, ".ai-to-prod.json"),
 			JSON.stringify({
 				disabledChecks: ["empty-catch-block"],
 				minSeverity: "high",
@@ -128,12 +128,12 @@ describe("workspace scanner, config loading & CLI runner", () => {
 		expect(paths).not.toContain("src/binary.ts");
 	});
 
-	it("handles malformed .vibetoprod.json safely without crashing", () => {
+	it("handles malformed .ai-to-prod.json safely without crashing", () => {
 		const dir = makeTempDir();
-		fs.writeFileSync(path.join(dir, ".vibetoprod.json"), "{ invalid json");
+		fs.writeFileSync(path.join(dir, ".ai-to-prod.json"), "{ invalid json");
 		expect(loadProjectConfig(dir)).toEqual({});
 
-		fs.writeFileSync(path.join(dir, ".vibetoprod.json"), "null");
+		fs.writeFileSync(path.join(dir, ".ai-to-prod.json"), "null");
 		expect(loadProjectConfig(dir)).toEqual({});
 	});
 
@@ -157,7 +157,7 @@ describe("workspace scanner, config loading & CLI runner", () => {
 		expect(out.at(-1)).toContain("Usage:");
 
 		expect(runCli(["--version"], io)).toBe(0);
-		expect(out.at(-1)).toContain("vibe-to-prod v");
+		expect(out.at(-1)).toContain("aitoprod v");
 
 		expect(runCli(["--unknown"], io)).toBe(2);
 		expect(err.at(-1)).toContain("Unknown flag");
@@ -186,8 +186,8 @@ describe("workspace scanner, config loading & CLI runner", () => {
 			"utf8",
 		);
 		expect(checklistContent).toContain(
-			"# VibeToProd Production Readiness Checklist",
+			"# AI To Prod Production Readiness Checklist",
 		);
-		expect(checklistContent).toContain("VTP-SEC-001");
+		expect(checklistContent).toContain("ATP-SEC-001");
 	});
 });

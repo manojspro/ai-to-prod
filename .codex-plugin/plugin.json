@@ -1,14 +1,14 @@
 {
-	"name": "vibe-to-prod",
-	"displayName": "VibeToProd",
+	"name": "ai-to-prod",
+	"displayName": "AI To Prod",
 	"version": "0.1.0",
 	"description": "Make your app production ready: audit, score, and harden vibe-coded apps before launch. Catch leaked secrets, missing rate limits, unsafe CORS & weak error handling at ₹0 token cost.",
 	"author": {
-		"name": "Manoj ",
+		"name": "Manoj Salvi (MPrifact)",
 		"url": "https://github.com/manojspro"
 	},
-	"homepage": "https://ai-utilities.pages.dev/plugins/vibe-to-prod",
-	"repository": "https://github.com/manojspro/vibe-to-prod",
+	"homepage": "https://ai-utilities.pages.dev/plugins/ai-to-prod",
+	"repository": "https://github.com/manojspro/aitoprod",
 	"license": "MIT",
 	"skills": "./skills"
 }

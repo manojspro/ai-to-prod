@@ -10,7 +10,7 @@ import { FAKE_STRIPE_KEY } from "./test-secrets.js";
 const tempDirs: string[] = [];
 
 function initTempGitRepo(): string {
-	const dir = fs.mkdtempSync(path.join(os.tmpdir(), "vtp-git-test-"));
+	const dir = fs.mkdtempSync(path.join(os.tmpdir(), "atp-git-test-"));
 	tempDirs.push(dir);
 	execFileSync("git", ["init", "-b", "main"], { cwd: dir, stdio: "ignore" });
 	execFileSync("git", ["config", "user.email", "test@example.com"], {

@@ -36,7 +36,7 @@ const SECRET_PATTERNS: readonly {
 export const SECRET_CHECKS: readonly ProdCheck[] = [
 	{
 		id: "hardcoded-secret",
-		code: "VTP-SEC-001",
+		code: "ATP-SEC-001",
 		pillar: "secrets",
 		defaultSeverity: "critical",
 		scope: "file",
@@ -77,7 +77,7 @@ export const SECRET_CHECKS: readonly ProdCheck[] = [
 					}
 					seenLines.add(line);
 					findings.push({
-						id: "VTP-SEC-001",
+						id: "ATP-SEC-001",
 						checkId: "hardcoded-secret",
 						pillar: "secrets",
 						severity: "critical",
@@ -99,7 +99,7 @@ export const SECRET_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "client-exposed-secret",
-		code: "VTP-SEC-002",
+		code: "ATP-SEC-002",
 		pillar: "secrets",
 		defaultSeverity: "critical",
 		scope: "file",
@@ -126,7 +126,7 @@ export const SECRET_CHECKS: readonly ProdCheck[] = [
 				seenLines.add(line);
 				const varName = match[0] ?? "NEXT_PUBLIC_*";
 				findings.push({
-					id: "VTP-SEC-002",
+					id: "ATP-SEC-002",
 					checkId: "client-exposed-secret",
 					pillar: "secrets",
 					severity: "critical",
@@ -147,7 +147,7 @@ export const SECRET_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "dotenv-unignored",
-		code: "VTP-SEC-003",
+		code: "ATP-SEC-003",
 		pillar: "secrets",
 		defaultSeverity: "critical",
 		scope: "project",
@@ -183,7 +183,7 @@ export const SECRET_CHECKS: readonly ProdCheck[] = [
 				gitignore?.normalizedPath ?? envFiles[0]?.normalizedPath ?? ".env";
 			return [
 				{
-					id: "VTP-SEC-003",
+					id: "ATP-SEC-003",
 					checkId: "dotenv-unignored",
 					pillar: "secrets",
 					severity: "critical",

@@ -13,7 +13,7 @@ import { FAKE_GEMINI_KEY, FAKE_STRIPE_KEY } from "./test-secrets.js";
 const tempDirs: string[] = [];
 
 function makeTempDir(): string {
-	const dir = fs.mkdtempSync(path.join(os.tmpdir(), "vtp-edge-test-"));
+	const dir = fs.mkdtempSync(path.join(os.tmpdir(), "atp-edge-test-"));
 	tempDirs.push(dir);
 	return dir;
 }
@@ -135,7 +135,7 @@ describe("scanner & CLI branch coverage", () => {
 			"/root-only.ts\n*.gen.ts\n!keep.gen.ts\n",
 		);
 		fs.writeFileSync(
-			path.join(dir, ".vibetoprod.json"),
+			path.join(dir, ".ai-to-prod.json"),
 			JSON.stringify({
 				ignoreTestFiles: false,
 				includeProjectChecks: false,

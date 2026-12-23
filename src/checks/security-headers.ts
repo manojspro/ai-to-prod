@@ -7,7 +7,7 @@ const SECURITY_HEADER_SIGNALS =
 export const SECURITY_HEADER_CHECKS: readonly ProdCheck[] = [
 	{
 		id: "tls-verify-disabled",
-		code: "VTP-HDR-001",
+		code: "ATP-HDR-001",
 		pillar: "security-headers",
 		defaultSeverity: "critical",
 		scope: "file",
@@ -53,7 +53,7 @@ export const SECURITY_HEADER_CHECKS: readonly ProdCheck[] = [
 					}
 					seenLines.add(line);
 					findings.push({
-						id: "VTP-HDR-001",
+						id: "ATP-HDR-001",
 						checkId: "tls-verify-disabled",
 						pillar: "security-headers",
 						severity: "critical",
@@ -75,7 +75,7 @@ export const SECURITY_HEADER_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "insecure-cookie",
-		code: "VTP-HDR-002",
+		code: "ATP-HDR-002",
 		pillar: "security-headers",
 		defaultSeverity: "high",
 		scope: "file",
@@ -110,7 +110,7 @@ export const SECURITY_HEADER_CHECKS: readonly ProdCheck[] = [
 					}
 					seenLines.add(line);
 					findings.push({
-						id: "VTP-HDR-002",
+						id: "ATP-HDR-002",
 						checkId: "insecure-cookie",
 						pillar: "security-headers",
 						severity: "high",
@@ -132,7 +132,7 @@ export const SECURITY_HEADER_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "auth-bypass-todo",
-		code: "VTP-HDR-003",
+		code: "ATP-HDR-003",
 		pillar: "security-headers",
 		defaultSeverity: "critical",
 		scope: "file",
@@ -158,7 +158,7 @@ export const SECURITY_HEADER_CHECKS: readonly ProdCheck[] = [
 					}
 					seenLines.add(line);
 					findings.push({
-						id: "VTP-HDR-003",
+						id: "ATP-HDR-003",
 						checkId: "auth-bypass-todo",
 						pillar: "security-headers",
 						severity: "critical",
@@ -180,7 +180,7 @@ export const SECURITY_HEADER_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "missing-security-headers",
-		code: "VTP-HDR-004",
+		code: "ATP-HDR-004",
 		pillar: "security-headers",
 		defaultSeverity: "medium",
 		scope: "project",
@@ -199,7 +199,7 @@ export const SECURITY_HEADER_CHECKS: readonly ProdCheck[] = [
 			const entryFile = ctx.files[0]?.normalizedPath ?? "project";
 			return [
 				{
-					id: "VTP-HDR-004",
+					id: "ATP-HDR-004",
 					checkId: "missing-security-headers",
 					pillar: "security-headers",
 					severity: "medium",

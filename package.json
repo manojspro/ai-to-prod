@@ -1,20 +1,20 @@
 {
-	"name": "vibe-to-prod",
+	"name": "aitoprod",
 	"version": "0.1.0",
 	"description": "Make your app production ready: audit, score, and harden vibe-coded apps before launch. Catch leaked secrets, missing rate limits, unsafe CORS & weak error handling at ₹0 token cost.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",
-	"homepage": "https://ai-utilities.pages.dev/plugins/vibe-to-prod",
+	"homepage": "https://ai-utilities.pages.dev/plugins/ai-to-prod",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/manojspro/vibe-to-prod.git"
+		"url": "git+https://github.com/manojspro/aitoprod.git"
 	},
 	"bugs": {
-		"url": "https://github.com/manojspro/vibe-to-prod/issues"
+		"url": "https://github.com/manojspro/aitoprod/issues"
 	},
 	"keywords": [
-		"vibe-to-prod",
-		"vibetoprod",
+		"aitoprod",
+		"ai-to-prod",
 		"production-readiness",
 		"security-audit",
 		"ai-coding",
@@ -35,7 +35,7 @@
 	"module": "./dist/index.js",
 	"types": "./dist/index.d.ts",
 	"bin": {
-		"vibe-to-prod": "./dist/cli.js"
+		"aitoprod": "./dist/cli.js"
 	},
 	"exports": {
 		".": {
@@ -64,7 +64,7 @@
 		"test:coverage": "vitest run --coverage",
 		"sync-version": "node scripts/sync-version.mjs",
 		"version-packages": "changeset version && node scripts/sync-version.mjs && pnpm lint:fix",
-		"check:pack": "publint && rm -f vibe-to-prod-*.tgz && pnpm pack && attw vibe-to-prod-*.tgz && rm -f vibe-to-prod-*.tgz",
+		"check:pack": "publint && rm -f aitoprod-*.tgz && pnpm pack && attw aitoprod-*.tgz && rm -f aitoprod-*.tgz",
 		"check:all": "pnpm typecheck && pnpm lint && pnpm test && pnpm build && pnpm check:pack",
 		"release:publish": "pnpm build && changeset publish"
 	},

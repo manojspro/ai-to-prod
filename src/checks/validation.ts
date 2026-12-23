@@ -7,7 +7,7 @@ const VALIDATOR_SIGNALS =
 export const VALIDATION_CHECKS: readonly ProdCheck[] = [
 	{
 		id: "raw-sql-interpolation",
-		code: "VTP-VAL-001",
+		code: "ATP-VAL-001",
 		pillar: "validation",
 		defaultSeverity: "critical",
 		scope: "file",
@@ -47,7 +47,7 @@ export const VALIDATION_CHECKS: readonly ProdCheck[] = [
 					}
 					seenLines.add(line);
 					findings.push({
-						id: "VTP-VAL-001",
+						id: "ATP-VAL-001",
 						checkId: "raw-sql-interpolation",
 						pillar: "validation",
 						severity: "critical",
@@ -70,7 +70,7 @@ export const VALIDATION_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "unsafe-eval-or-html",
-		code: "VTP-VAL-002",
+		code: "ATP-VAL-002",
 		pillar: "validation",
 		defaultSeverity: "critical",
 		scope: "file",
@@ -119,7 +119,7 @@ export const VALIDATION_CHECKS: readonly ProdCheck[] = [
 					}
 					seenLines.add(line);
 					findings.push({
-						id: "VTP-VAL-002",
+						id: "ATP-VAL-002",
 						checkId: "unsafe-eval-or-html",
 						pillar: "validation",
 						severity: "critical",
@@ -141,7 +141,7 @@ export const VALIDATION_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "unvalidated-request-body",
-		code: "VTP-VAL-003",
+		code: "ATP-VAL-003",
 		pillar: "validation",
 		defaultSeverity: "high",
 		scope: "file",
@@ -169,7 +169,7 @@ export const VALIDATION_CHECKS: readonly ProdCheck[] = [
 					}
 					seenLines.add(line);
 					findings.push({
-						id: "VTP-VAL-003",
+						id: "ATP-VAL-003",
 						checkId: "unvalidated-request-body",
 						pillar: "validation",
 						severity: "high",

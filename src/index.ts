@@ -1,4 +1,4 @@
-export const PACKAGE_NAME = "vibe-to-prod";
+export const PACKAGE_NAME = "aitoprod";
 export const VERSION = "0.1.0";
 
 export { CHECKS, PILLARS } from "./checks/index.js";

@@ -10,7 +10,7 @@ const BODY_LIMIT_SIGNALS =
 export const API_ABUSE_CHECKS: readonly ProdCheck[] = [
 	{
 		id: "cors-wildcard-credentials",
-		code: "VTP-API-001",
+		code: "ATP-API-001",
 		pillar: "api-abuse",
 		defaultSeverity: "critical",
 		scope: "file",
@@ -57,7 +57,7 @@ export const API_ABUSE_CHECKS: readonly ProdCheck[] = [
 					seenLines.add(line);
 					const severity = hasCredentials ? "critical" : "high";
 					findings.push({
-						id: "VTP-API-001",
+						id: "ATP-API-001",
 						checkId: "cors-wildcard-credentials",
 						pillar: "api-abuse",
 						severity,
@@ -82,7 +82,7 @@ export const API_ABUSE_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "missing-rate-limit",
-		code: "VTP-API-002",
+		code: "ATP-API-002",
 		pillar: "api-abuse",
 		defaultSeverity: "high",
 		scope: "project",
@@ -101,7 +101,7 @@ export const API_ABUSE_CHECKS: readonly ProdCheck[] = [
 			const entryFile = ctx.files[0]?.normalizedPath ?? "project";
 			return [
 				{
-					id: "VTP-API-002",
+					id: "ATP-API-002",
 					checkId: "missing-rate-limit",
 					pillar: "api-abuse",
 					severity: "high",
@@ -120,7 +120,7 @@ export const API_ABUSE_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "missing-body-limit",
-		code: "VTP-API-003",
+		code: "ATP-API-003",
 		pillar: "api-abuse",
 		defaultSeverity: "medium",
 		scope: "project",
@@ -147,7 +147,7 @@ export const API_ABUSE_CHECKS: readonly ProdCheck[] = [
 			const entryFile = ctx.files[0]?.normalizedPath ?? "project";
 			return [
 				{
-					id: "VTP-API-003",
+					id: "ATP-API-003",
 					checkId: "missing-body-limit",
 					pillar: "api-abuse",
 					severity: "medium",

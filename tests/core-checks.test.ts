@@ -24,7 +24,7 @@ import {
 
 describe("core metadata, language & framework detection", () => {
 	it("exposes package metadata, 6 pillars summing to 100%, and 21 checks", () => {
-		expect(PACKAGE_NAME).toBe("vibe-to-prod");
+		expect(PACKAGE_NAME).toBe("aitoprod");
 		expect(VERSION).toMatch(/^\d+\.\d+\.\d+/);
 		expect(PILLARS).toHaveLength(6);
 		expect(PILLARS.reduce((sum, p) => sum + p.weight, 0)).toBe(100);
@@ -448,7 +448,7 @@ describe("scoring math, caps, checklist & formatters", () => {
 
 		const oneCritical = computeScores([
 			{
-				id: "VTP-OPS-001",
+				id: "ATP-OPS-001",
 				checkId: "secret-in-logs",
 				pillar: "deploy-observability",
 				severity: "critical",
@@ -467,7 +467,7 @@ describe("scoring math, caps, checklist & formatters", () => {
 
 		const twoHighs = computeScores([
 			{
-				id: "VTP-OPS-002",
+				id: "ATP-OPS-002",
 				checkId: "debug-mode-enabled",
 				pillar: "deploy-observability",
 				severity: "high",
@@ -480,7 +480,7 @@ describe("scoring math, caps, checklist & formatters", () => {
 				fixRecipe: "f",
 			},
 			{
-				id: "VTP-RES-001",
+				id: "ATP-RES-001",
 				checkId: "empty-catch-block",
 				pillar: "resilience",
 				severity: "high",
@@ -499,7 +499,7 @@ describe("scoring math, caps, checklist & formatters", () => {
 
 		const oneLow = computeScores([
 			{
-				id: "VTP-OPS-004",
+				id: "ATP-OPS-004",
 				checkId: "noisy-debug-logging",
 				pillar: "deploy-observability",
 				severity: "low",

@@ -1,18 +1,20 @@
 {
 	"$schema": "https://antigravity.google/schemas/v1/plugin.json",
-	"name": "vibe-to-prod",
-	"displayName": "VibeToProd",
+	"name": "ai-to-prod",
+	"displayName": "AI To Prod",
 	"version": "0.1.0",
 	"description": "Make your app production ready: audit, score, and harden vibe-coded apps before launch. Catch leaked secrets, missing rate limits, unsafe CORS & weak error handling at ₹0 token cost.",
 	"author": {
-		"name": "Manoj  ",
+		"name": "Manoj Salvi (MPrifact)",
 		"url": "https://github.com/manojspro"
 	},
-	"homepage": "https://ai-utilities.pages.dev/plugins/vibe-to-prod",
-	"repository": "https://github.com/manojspro/vibe-to-prod",
+	"homepage": "https://ai-utilities.pages.dev/plugins/ai-to-prod",
+	"repository": "https://github.com/manojspro/aitoprod",
 	"license": "MIT",
 	"logo": "assets/logo.svg",
 	"keywords": [
+		"ai-to-prod",
+		"aitoprod",
 		"production-readiness",
 		"security-audit",
 		"vibe-coding",
@@ -23,7 +25,7 @@
 	],
 	"skills": "./skills",
 	"suggestedPrompts": [
-		"Run /vibetoprod to audit this repo and show my 0-100 Prod-Ready Score",
+		"Run /ai-to-prod to audit this repo and show my 0-100 Prod-Ready Score",
 		"Audit my current git diff for CRITICAL production blockers before launch",
 		"Generate a tailored PROD_CHECKLIST.md and help me fix the top ship blockers"
 	]

@@ -5,7 +5,7 @@ import type { ProdCheck, ProdFinding } from "../core/types.js";
 export const RESILIENCE_CHECKS: readonly ProdCheck[] = [
 	{
 		id: "empty-catch-block",
-		code: "VTP-RES-001",
+		code: "ATP-RES-001",
 		pillar: "resilience",
 		defaultSeverity: "high",
 		scope: "file",
@@ -29,7 +29,7 @@ export const RESILIENCE_CHECKS: readonly ProdCheck[] = [
 				}
 				seenLines.add(line);
 				findings.push({
-					id: "VTP-RES-001",
+					id: "ATP-RES-001",
 					checkId: "empty-catch-block",
 					pillar: "resilience",
 					severity: "high",
@@ -50,7 +50,7 @@ export const RESILIENCE_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "dev-errors-in-prod",
-		code: "VTP-RES-002",
+		code: "ATP-RES-002",
 		pillar: "resilience",
 		defaultSeverity: "high",
 		scope: "file",
@@ -107,7 +107,7 @@ export const RESILIENCE_CHECKS: readonly ProdCheck[] = [
 					}
 					seenLines.add(line);
 					findings.push({
-						id: "VTP-RES-002",
+						id: "ATP-RES-002",
 						checkId: "dev-errors-in-prod",
 						pillar: "resilience",
 						severity: "high",
@@ -129,7 +129,7 @@ export const RESILIENCE_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "missing-error-boundary",
-		code: "VTP-RES-003",
+		code: "ATP-RES-003",
 		pillar: "resilience",
 		defaultSeverity: "medium",
 		scope: "project",
@@ -176,7 +176,7 @@ export const RESILIENCE_CHECKS: readonly ProdCheck[] = [
 
 			return [
 				{
-					id: "VTP-RES-003",
+					id: "ATP-RES-003",
 					checkId: "missing-error-boundary",
 					pillar: "resilience",
 					severity: "medium",
@@ -195,7 +195,7 @@ export const RESILIENCE_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "missing-graceful-shutdown",
-		code: "VTP-RES-004",
+		code: "ATP-RES-004",
 		pillar: "resilience",
 		defaultSeverity: "medium",
 		scope: "project",
@@ -216,7 +216,7 @@ export const RESILIENCE_CHECKS: readonly ProdCheck[] = [
 			const entryFile = ctx.files[0]?.normalizedPath ?? "project";
 			return [
 				{
-					id: "VTP-RES-004",
+					id: "ATP-RES-004",
 					checkId: "missing-graceful-shutdown",
 					pillar: "resilience",
 					severity: "medium",

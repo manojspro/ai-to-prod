@@ -2,7 +2,7 @@
 trigger: always_on
 ---
 
-# VibeToProd — Production Hardening Guardrails
+# AI To Prod — Production Hardening Guardrails
 
 When writing or modifying application code (TypeScript, JavaScript, Python, or C#), follow these production safety invariants:
 

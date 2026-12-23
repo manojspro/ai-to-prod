@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="VibeToProd Logo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="AI To Prod Logo">
   <defs>
-    <linearGradient id="vtp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="atp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1220" />
       <stop offset="100%" stop-color="#132238" />
     </linearGradient>
-    <linearGradient id="vtp-shield" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="atp-shield" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#22C55E" />
       <stop offset="100%" stop-color="#0EA5E9" />
     </linearGradient>
-    <linearGradient id="vtp-check" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="atp-check" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#F8FAFC" />
       <stop offset="100%" stop-color="#BAE6FD" />
     </linearGradient>
   </defs>
-  <rect width="512" height="512" rx="112" fill="url(#vtp-bg)" />
-  <path d="M256 72L404 128V246C404 344 338 418 256 444C174 418 108 344 108 246V128L256 72Z" fill="none" stroke="url(#vtp-shield)" stroke-width="28" stroke-linejoin="round" />
+  <rect width="512" height="512" rx="112" fill="url(#atp-bg)" />
+  <path d="M256 72L404 128V246C404 344 338 418 256 444C174 418 108 344 108 246V128L256 72Z" fill="none" stroke="url(#atp-shield)" stroke-width="28" stroke-linejoin="round" />
   <path d="M256 108L372 152V244C372 322 320 382 256 404C192 382 140 322 140 244V152L256 108Z" fill="#0F172A" />
-  <path d="M188 252L236 300L332 198" fill="none" stroke="url(#vtp-check)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M188 252L236 300L332 198" fill="none" stroke="url(#atp-check)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" />
   <circle cx="386" cy="118" r="22" fill="#22C55E" />
 </svg>

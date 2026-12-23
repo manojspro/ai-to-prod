@@ -60,7 +60,7 @@ describe("PostToolUse hook contract", () => {
 		);
 		expect(highOnly).toEqual({ continue: true });
 
-		const dir = fs.mkdtempSync(path.join(os.tmpdir(), "vtp-hook-test-"));
+		const dir = fs.mkdtempSync(path.join(os.tmpdir(), "atp-hook-test-"));
 		tempDirs.push(dir);
 		const filePath = path.join(dir, "server.ts");
 		fs.writeFileSync(filePath, `const k = "${FAKE_STRIPE_KEY}";\n`);
@@ -72,7 +72,7 @@ describe("PostToolUse hook contract", () => {
 			dir,
 		);
 		expect(critical.continue).toBe(true);
-		expect(critical.systemMessage).toContain("VTP-SEC-001");
+		expect(critical.systemMessage).toContain("ATP-SEC-001");
 		expect(critical.systemMessage).not.toContain("OpQrStUvWxYz");
 
 		const out: string[] = [];
@@ -128,20 +128,20 @@ describe("multi-platform storefront & version sync contract", () => {
 		expect(fs.existsSync(path.join(root, "AGENTS.md"))).toBe(false);
 		expect(fs.existsSync(path.join(root, "assets/logo.svg"))).toBe(true);
 		expect(fs.existsSync(path.join(root, "hooks.json"))).toBe(true);
-		expect(fs.existsSync(path.join(root, "scripts/vibetoprod-hook"))).toBe(
+		expect(fs.existsSync(path.join(root, "scripts/ai-to-prod-hook"))).toBe(
 			true,
 		);
 
 		const rule = fs.readFileSync(
-			path.join(root, "rules/vibetoprod.md"),
+			path.join(root, "rules/ai-to-prod.md"),
 			"utf8",
 		);
 		expect(rule).toContain("trigger: always_on");
 
 		const skill = fs.readFileSync(
-			path.join(root, "skills/vibetoprod/SKILL.md"),
+			path.join(root, "skills/ai-to-prod/SKILL.md"),
 			"utf8",
 		);
-		expect(skill).toContain("name: vibetoprod");
+		expect(skill).toContain("name: ai-to-prod");
 	});
 });

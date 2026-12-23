@@ -3,7 +3,7 @@ import type { AuditReport, ReportFormat } from "./types.js";
 
 function formatTextReport(report: AuditReport): string {
 	const lines: string[] = [
-		`VibeToProd Audit — Score: ${report.score}/100 (Grade ${report.grade}) | ${report.shipReady ? "SHIP READY" : "BLOCKED"}`,
+		`AI To Prod Audit — Score: ${report.score}/100 (Grade ${report.grade}) | ${report.shipReady ? "SHIP READY" : "BLOCKED"}`,
 		`Files: ${report.filesScanned} | Findings: ${report.summary.critical} critical, ${report.summary.high} high, ${report.summary.medium} medium, ${report.summary.low} low`,
 		"",
 		"Pillars:",

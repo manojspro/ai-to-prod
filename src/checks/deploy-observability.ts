@@ -15,7 +15,7 @@ const SENSITIVE_ARG_RE =
 export const DEPLOY_OBSERVABILITY_CHECKS: readonly ProdCheck[] = [
 	{
 		id: "secret-in-logs",
-		code: "VTP-OPS-001",
+		code: "ATP-OPS-001",
 		pillar: "deploy-observability",
 		defaultSeverity: "critical",
 		scope: "file",
@@ -50,7 +50,7 @@ export const DEPLOY_OBSERVABILITY_CHECKS: readonly ProdCheck[] = [
 
 				seenLines.add(line);
 				findings.push({
-					id: "VTP-OPS-001",
+					id: "ATP-OPS-001",
 					checkId: "secret-in-logs",
 					pillar: "deploy-observability",
 					severity: "critical",
@@ -71,7 +71,7 @@ export const DEPLOY_OBSERVABILITY_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "debug-mode-enabled",
-		code: "VTP-OPS-002",
+		code: "ATP-OPS-002",
 		pillar: "deploy-observability",
 		defaultSeverity: "high",
 		scope: "file",
@@ -106,7 +106,7 @@ export const DEPLOY_OBSERVABILITY_CHECKS: readonly ProdCheck[] = [
 					}
 					seenLines.add(line);
 					findings.push({
-						id: "VTP-OPS-002",
+						id: "ATP-OPS-002",
 						checkId: "debug-mode-enabled",
 						pillar: "deploy-observability",
 						severity: "high",
@@ -128,7 +128,7 @@ export const DEPLOY_OBSERVABILITY_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "missing-health-probe",
-		code: "VTP-OPS-003",
+		code: "ATP-OPS-003",
 		pillar: "deploy-observability",
 		defaultSeverity: "medium",
 		scope: "project",
@@ -149,7 +149,7 @@ export const DEPLOY_OBSERVABILITY_CHECKS: readonly ProdCheck[] = [
 			const entryFile = ctx.files[0]?.normalizedPath ?? "project";
 			return [
 				{
-					id: "VTP-OPS-003",
+					id: "ATP-OPS-003",
 					checkId: "missing-health-probe",
 					pillar: "deploy-observability",
 					severity: "medium",
@@ -169,7 +169,7 @@ export const DEPLOY_OBSERVABILITY_CHECKS: readonly ProdCheck[] = [
 	},
 	{
 		id: "noisy-debug-logging",
-		code: "VTP-OPS-004",
+		code: "ATP-OPS-004",
 		pillar: "deploy-observability",
 		defaultSeverity: "low",
 		scope: "file",
@@ -192,7 +192,7 @@ export const DEPLOY_OBSERVABILITY_CHECKS: readonly ProdCheck[] = [
 			const line = getLineNumber(file.codeMasked, firstOffset);
 			return [
 				{
-					id: "VTP-OPS-004",
+					id: "ATP-OPS-004",
 					checkId: "noisy-debug-logging",
 					pillar: "deploy-observability",
 					severity: "low",

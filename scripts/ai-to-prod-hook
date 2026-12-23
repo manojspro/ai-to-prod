@@ -10,7 +10,7 @@ INPUT=$(cat 2>/dev/null || true)
 if [ -f "${LOCAL_CLI}" ] && command -v node >/dev/null 2>&1; then
 	OUT=$(printf '%s' "${INPUT}" | node "${LOCAL_CLI}" hook 2>/dev/null || true)
 elif command -v npx >/dev/null 2>&1; then
-	OUT=$(printf '%s' "${INPUT}" | npx --yes --quiet vibe-to-prod hook 2>/dev/null || true)
+	OUT=$(printf '%s' "${INPUT}" | npx --yes --quiet aitoprod hook 2>/dev/null || true)
 else
 	OUT=""
 fi
